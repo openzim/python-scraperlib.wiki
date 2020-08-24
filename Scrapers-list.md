@@ -20,9 +20,9 @@ _Note_: this list might be out-dated. Check [Openzim's github repositories](http
 * [python_scaperlib](https://github.com/openzim/python_scraperlib), common scraping tools for Python scrapers.
 * [zimfarm](https://github.com/openzim/zimfarm), platform spawning scrape runs for all scrapers.
 
-# Non-python scrapers
+# Node-js scrapers
 
-* [mwoffliner](https://github.com/openzim/mwoffliner) (`nodejs`) for [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki).
+* [mwoffliner](https://github.com/openzim/mwoffliner) for [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki).
 * [phet](https://github.com/openzim/phet) for [PhET](https://phet.colorado.edu/).
 * [zip2zim](https://github.com/openzim/zip2zim) for static HTML websites ([online service](https://zip2zim.openzim.org/)).
 
