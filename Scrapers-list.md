@@ -4,7 +4,7 @@ _Note_: this list might be out-dated. Check [Openzim's github repositories](http
 
 * [openedx](https://github.com/openzim/openedx) for MOOCs hosted on [Open edX](https://open.edx.org/) instances.
 * [sotoki](https://github.com/openzim/sotoki) for [Stack Exchange](https://stackexchange.com/sites) projects.
-* [gutenbeg](https://github.com/openzim/gutenberg) for [Project Gutenberg](http://www.gutenberg.org/).
+* [gutenberg](https://github.com/openzim/gutenberg) for [Project Gutenberg](http://www.gutenberg.org/).
 * [warc2zim](https://github.com/openzim/warc2zim) for converting [Web ARChive](https://en.wikipedia.org/wiki/Web_ARChive) files.
 * [zimit](https://github.com/openzim/zimit) a generic website to ZIM scraper using `warc2zim`.
 * [ted](https://github.com/openzim/ted) for [TED](https://www.ted.com/).
