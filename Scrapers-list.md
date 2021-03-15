@@ -9,7 +9,7 @@ _Note_: this list might be out-dated. Check [Openzim's github repositories](http
 * [zimit](https://github.com/openzim/zimit) a generic website to ZIM scraper using `warc2zim`.
 * [ted](https://github.com/openzim/ted) for [TED](https://www.ted.com/).
 * [youtube](https://github.com/openzim/youtube) for [YouTube](https://www.youtube.com/).
-* [libretexts](https://github.com/openzim/libretexts) for [LibreTexts](https://libretexts.org/).
+* [librechef](https://github.com/openzim/sushi-chef-libretext/) and [kolibri2zim](https://github.com/openzim/kolibri2zim/) for [LibreTexts](https://libretexts.org/).
 * [nautilus](https://github.com/openzim/nautilus) for generic files collections.
 * [kalite](https://github.com/openzim/kalite) for [ka-lite](https://github.com/benjaoming/ka-lite).
 * [education-numerique](https://github.com/openzim/education-numerique) for [Éducation & Numérique](https://www.education-et-numerique.org/).
@@ -17,7 +17,7 @@ _Note_: this list might be out-dated. Check [Openzim's github repositories](http
 ## Tools
 
 * [python-libzim](https://github.com/openzim/python-libzim), the [libzim](https://github.com/openzim/libzim) binding for Python.
-* [python_scaperlib](https://github.com/openzim/python_scraperlib), common scraping tools for Python scrapers.
+* [python-scaperlib](https://github.com/openzim/python-scraperlib), common scraping tools for Python scrapers.
 * [zimfarm](https://github.com/openzim/zimfarm), platform spawning scrape runs for all scrapers.
 
 # Node-js scrapers
