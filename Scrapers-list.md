@@ -11,7 +11,6 @@ _Note_: this list might be out-dated. Check [Openzim's github repositories](http
 * [youtube](https://github.com/openzim/youtube) for [YouTube](https://www.youtube.com/).
 * [librechef](https://github.com/openzim/sushi-chef-libretext/) and [kolibri2zim](https://github.com/openzim/kolibri2zim/) for [LibreTexts](https://libretexts.org/).
 * [nautilus](https://github.com/openzim/nautilus) for generic files collections.
-* [kalite](https://github.com/openzim/kalite) for [ka-lite](https://github.com/benjaoming/ka-lite).
 * [education-numerique](https://github.com/openzim/education-numerique) for [Éducation & Numérique](https://www.education-et-numerique.org/).
 
 ## Tools
