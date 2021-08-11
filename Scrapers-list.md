@@ -2,6 +2,7 @@ _Note_: this list might be out-dated. Check [Openzim's github repositories](http
 
 # Python scrapers
 
+* [wikihow](https://github.com/openzim/wikihow) for [wikiHow](https://www.wikihow.com/Main-Page) websites.
 * [openedx](https://github.com/openzim/openedx) for MOOCs hosted on [Open edX](https://open.edx.org/) instances.
 * [sotoki](https://github.com/openzim/sotoki) for [Stack Exchange](https://stackexchange.com/sites) projects.
 * [gutenberg](https://github.com/openzim/gutenberg) for [Project Gutenberg](http://www.gutenberg.org/).
