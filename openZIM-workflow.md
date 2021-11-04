@@ -1,31 +1,31 @@
 openZIM products mostly fall into two categories: Scrapers producing ZIM files and internal tools to manage everything around them.
 
-Because of this and the profile of our audience, we don't need to maintain different releases:
+Because of this and the profile of our audience, we do not need to maintain different releases:
 
-- Internal tools are unreleased and deployed continuously. Outside users are rare.
+- Internal tools remain unreleased, and are deployed continuously. Outside users are rare.
 - Scrapers are mostly used in the [Zimfarm](https://github.com/openzim/zimfarm), using pinned releases. Non-Zimfarm users are tech-savvy persons due to the nature of the tools. Should a release be problematic for their usecase, they are invited to upgrade.
 
-Our workflow is thus **mostly trunk-based**. We keep a **single stable branch named `master` or `main`** (depending on when it was created).
+Our workflow is thus **mostly trunk-based**. We keep a **single stable branch** named **`master`** or **`main`** (depending on when it was created).
 
-**Features and bug fixes should respond to Issues on github** (open one first if there's none) and are developed on separate branches. There is no naming convention for those branches.
+Features and bug fixes should **respond to Issues** on github (open one first if there's none) and are developed on separate branches. There is no naming convention for those branches.
 
-Pushing to **main branch is usually not permitted**.
+Pushing to main branch is usually **not permitted**.
 
 Code is **merged-in via reviewed Pull Requests**:
 
 - if you have access to the repository, push your code on a branch there instead of a fork. Reviewers frequently push to PRs to speed-up review.
 - you probably know who's going to review your work (the repo maintainer•s). If unsure, choose [kelson42](https://github.com/kelson42) who will reassign.
 - create a draft PR first, without requesting a review and check that all automated test/coverage/codefactor are passed. If you need assistance in getting that cleared, mention the maintainer in a PR comment.
-- Once this is OK, undraft your PR and request a review. No need to mention the reviewer, she/he will be notified. PR review is a priority for openZIM maintainers. Should you not receive feedback within 3d, mention `@kelson42` on a PR comment.
-- Use a concise, descriptive name for your PR.
-- If the PR not straight forward or if you derived from what was proposed in the Issue, use the PR description to summarize your work.
-- Make sure to link the fixed Issues to the PR so those gets closed on PR merge.
+- once this is OK, undraft your PR and request a review. No need to mention the reviewer, she/he will be notified. PR review is a priority for openZIM maintainers. Should you not receive feedback within 3d, mention `@kelson42` on a PR comment.
+- use a concise, descriptive name for your PR.
+- if the PR not straight forward or if you derived from what was proposed in the Issue, use the PR description to summarize your work.
+- make sure to link the fixed Issues to the PR so those gets closed on PR merge.
 - include CHANGELOG entries to your PR (if there's one).
-- Don't push to the branch after requesting review and before it got reviewed. If you need to, please send a PR comment first to halt the review and re-request/comment once you're done.
+- do not push to the branch after requesting review and before it got reviewed. If you need to, please send a PR comment first to halt the review and re-request/comment once you're done.
 - mark inline-review-comments as *resolved* once handled to ease re-reviews.
 - make sure to rebase off the main branch so it can be merged-in. don't merge main into your branch.
 - you **may** be asked to rebase your commits to clean-up the commits history.
-- Merge is done by reviewer through a merge commit.
+- merge is done by reviewer through a merge commit.
 
 
 ## About your code
