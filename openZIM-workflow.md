@@ -54,6 +54,7 @@ Backend and scrapers are written in Python.
 - Python 3.6+. With the introduction of 3.10 and the removal of 3.6 from GH Actions's [`macos-11`](https://github.com/actions/virtual-environments/blob/main/images/macos/macos-11-Readme.md#python) runner, we'll probably start 3.8+ where we see fits.
 - Web APIs written using [FastAPI](https://fastapi.tiangolo.com/). We are moving away from [Flask](https://flask.palletsprojects.com/en/2.0.x/) to save manually maintaining [OpenAPI spec](https://spec.openapis.org/oas/v3.1.0) and benefit from perf. improvements, websockets and simpler testing.
 - API access restrictions code should be permission-based, not role-based. Roles can wrap permissions though.
+- HTTP communications using [requests](https://pypi.org/project/requests/). Keeping an eye on [httpx](https://www.python-httpx.org/).
 - Coding style:
 	- [black](https://pypi.org/project/black/), [isort](https://pypi.org/project/isort/), [Flake8](https://pypi.org/project/flake8/) are mandatory.
 	- type hints and docstring unless obvious.
