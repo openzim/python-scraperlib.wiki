@@ -43,7 +43,7 @@ We need our code to be easy to understand and work-with. Keeping the same code s
 - Emails are sent using [Mailgun](https://www.mailgun.com/) API.
 - Scrapers cache and large files are stored on S3 Buckets at [Wasabi](https://www.wasabisys.com/). See our [S3 Cache Policy](https://github.com/openzim/zimfarm/wiki/S3-Cache-Policy).
 - don't include external dependencies in the repo. Repo should only contain our code. Most products include a setup script that downloads/installs such dependencies.
-- Databases to use MariaDB using [databases](https://pypi.org/project/databases/)+[orm[mysql]](https://pypi.org/project/orm/) or [SQLAlchemy](https://pypi.org/project/SQLAlchemy/). We are moving away from [MongoDB](https://www.mongodb.com/) because of its high RAM usage, complexity to use in relatively-common aggregation scenarios, limited NoSQL need and lack of support for our [backup-tool](https://github.com/kiwix/borg-backup/). Temporary (not backed-up) DB to use SQLite.
+- Databases to use MariaDB using [databases](https://pypi.org/project/databases/)+[armar[mysql]](https://pypi.org/project/ormar/) or [SQLAlchemy](https://pypi.org/project/SQLAlchemy/). We are moving away from [MongoDB](https://www.mongodb.com/) because of its high RAM usage, complexity to use in relatively-common aggregation scenarios, limited NoSQL need and lack of support for our [backup-tool](https://github.com/kiwix/borg-backup/). Temporary (not backed-up) DB to use SQLite.
 - CI is done using Github Actions. Code coverage is watched by [codecov](https://about.codecov.io/).
 - We use Continuous Deployment. [docker-publish-action](https://github.com/openzim/docker-publish-action) will build and push your image.
 
